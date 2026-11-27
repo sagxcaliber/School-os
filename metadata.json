@@ -1,0 +1,6 @@
+{
+  "name": "VidyaSetu OS — School Management System",
+  "description": "Complete K-12 School Management System with Owner Command Center, Attendance, Fee & Payroll Finance, Homework Checker, PTM Notifier, 360° Student Profiles, and Role-Based Portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
